@@ -1,9 +1,9 @@
 # Jobs
 
-## Create a Job
+### Create a Job
 Go to main menu, **Integration > Jobs**. Click 'New Job' button on the right.
 
-## Configure a Job
+### Configure a Job
 Go to main menu, **Integration > Jobs**. Click on the Job name in the table.
 
 Job requires Hostgroup, Compute Resource and Content View to run.
@@ -14,7 +14,7 @@ Resource - Compute Resource that will be used by Foreman for provisioning. Only 
 Content View - non-composite Content View containing Repositories with packages that will be installed on the host once provisioning finishes.
 
 
-## Running a Job
+### Running a Job
 
 Job run is triggered when Repository included in Job through it's Content View is successfully synced.
   

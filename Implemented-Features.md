@@ -13,7 +13,8 @@ Details tab shows Job overview. Left column shows Job name and how the Job is tr
 Hostgroup - Specifies the parameters of the host that will be provisioned. All Hostgroup properties, that can be set, should be properly configured (except for Lifecycle Environment). Smart Proxy should contain DHCP feature. Operating should use PXE boot and Katello Kickstart default. For detail see [Foreman doc](http://theforeman.org/manuals/1.6/index.html#1.Foreman1.6Manual).
 ![](http://i.imgur.com/a7VpQPX.png)
 
-Resource - Compute Resource that will be used by Foreman for provisioning. Only those within configured Compute Profile for selected Hostgroup are displayed in 'Resources' tab.
+Compute Resource - Compute Resource that will be used by Foreman for provisioning. Only those within configured Compute Profile for selected Hostgroup are displayed in 'Resources' tab. If Job has no Hostgroup set, no Compute resources will show in their tab. When Hostgroup is changed, Compute Resource for the Job is removed and must be set again.
+
 
 Content View - non-composite Content View containing Repositories with packages that will be installed on the host once provisioning finishes.
 

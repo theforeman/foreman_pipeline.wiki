@@ -33,9 +33,10 @@ To Environment - here is selected target Lifecycle Environment for the Job.
 ### Run a Job
 
 There are 3 possible ways to run a Job.
-1. Job is triggered when Repository included in Job through it's Content View is successfully synced.
-2. Job is triggered when Content View included in Job gets successfully promoted/published.
-3. Job is triggered manually.
+
+1.  Job is triggered when Repository included in Job through it's Content View is successfully synced.
+1.  Job is triggered when Content View included in Job gets successfully promoted/published.
+1.  Job is triggered manually.
 
 These options are set when job is created and may be changed in Job's details tab.
 
@@ -43,9 +44,11 @@ These options are set when job is created and may be changed in Job's details ta
 ## Tests
 
 Tests represent test files that will be handed over to Jenkins for execution.
+
 NOTE: not yet implemented
 
-# Jenkins Instances
-Jenkins servers at our disposal. 
+## Jenkins Instances
+Jenkins servers at our disposal.
+ 
 NOTE: in progress
   

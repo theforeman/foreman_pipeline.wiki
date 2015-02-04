@@ -46,12 +46,12 @@ These options are set when job is created and may be changed in Job's details ta
 Tests represent test files that will be handed over to Jenkins for execution.
 
 ### Create Test
-Go to main menu, **Integration > Tests**. Click on the **New Test** button on the right.
+Go to main menu, **Integration > Tests**. Click on the 'New Test' button on the right.
 
 ### Configure Test
 Go to main menu, **Integration > Tests**. Click on the Test name in the table.
 
-**Upload file content** - Allows uploading of test content from an existing file. Click on the **Choose file** button, then on the **Upload** button.
+**Upload file content** - Allows uploading of test content from an existing file. Click on the 'Choose file' button, then on the 'Upload' button.
 
 NOTE: not yet implemented
 

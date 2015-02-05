@@ -51,12 +51,20 @@ Go to main menu, **Integration > Tests**. Click on the 'New Test' button on the 
 ### Configure Test
 Go to main menu, **Integration > Tests**. Click on the Test name in the table.
 
-**Upload file content** - Allows uploading of test content from an existing file. Click on the 'Choose file' button, then on the 'Upload' button.
+**Upload file content** - Allows uploading of test content from an existing file. Click on the 'Choose file' button, then on the 'Upload' button. Plus sign next to 'Content' shows the current content of the uploaded test. 
 
-NOTE: not yet implemented
+NOTE: in progress
 
 ## Jenkins Instances
 Abstract representation of real Jenkins servers at our disposal.
+
+### Create Jenkins Instance
+Go to main menu, **Integration > Jenkins Instances**. Click on the 'New Jenkins Instance' button on the right.
+
+### Configure Jenkins Instance
+Got to main menu, **Integration > Jenkins Instances**. Click on the Jenkins Instance Name in the table.
+
+**Test Jenkins reachability** - Click on the 'Jenkins reachable?' button. If Jenkins can be reached, success message with Jenkins server version will be displayed.
  
 NOTE: in progress
   

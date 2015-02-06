@@ -18,7 +18,7 @@ Go to main menu, **Integration > Jobs**. Click on the Job name in the table.
 **Compute Resource** - Compute Resource that will be used by Foreman for provisioning. Only those within configured Compute Profile for selected Hostgroup are displayed in 'Resources' tab. If Job has no Hostgroup set, no Compute resources will show in their tab. When Hostgroup is changed, Compute Resource for the Job is removed and must be set again.
 ![](http://i.imgur.com/J9yTam0.png)
 
-**Content View** - non-composite Content View containing Repositories with packages that will be installed on the host once provisioning finishes.
+**Content View** - non-composite Content View containing Repositories with yum packages that will be installed on the host once provisioning finishes.
 ![](http://i.imgur.com/Zk8dLeg.png)
 
 **Tests** - test files to be handed over to Jenkins Instance for execution.

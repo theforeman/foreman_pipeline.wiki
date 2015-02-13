@@ -62,6 +62,23 @@ Abstract representation of real Jenkins servers at our disposal.
 Go to main menu, **Integration > Jenkins Instances**. Click on the 'New Jenkins Instance' button on the right.
 
 ### Configure Jenkins Instance
+
+```
+dig +short jenkins.example.com
+nslookup jenkins.example.com
+
+ssh-keyscan [hostname],[ip_address] >> ~/.ssh/known_hosts
+
+ssh-keygen -f ~/.ssh/foreman-jenkins -t rsa -N '' -q
+
+cat ~/.ssh/foreman-jenkins.pub | ssh root@jenkins.example.com "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
+
+root@jenkins.example.com's password:
+
+ssh -i ~/.ssh/foreman-jenkins root@jenkins.example.com
+
+Last login: Fri Feb 13 10:31:39 2015 from <somewhere>
+```
 Got to main menu, **Integration > Jenkins Instances**. Click on the Jenkins Instance Name in the table.
 
 **Test Jenkins reachability** - Click on the 'Jenkins reachable?' button. If Jenkins can be reached, success message with Jenkins server version will be displayed.

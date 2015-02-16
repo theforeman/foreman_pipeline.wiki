@@ -59,7 +59,8 @@ NOTE: in progress
 Abstract representation of real Jenkins servers at our disposal.
 
 ### Create Jenkins Instance
-Foreman needs SSH access to the machine running Jenkins. Foreman uses RSA certificates for authentication to Jenkins server, these have to be set up manually. You will need to know Jenkins server hostname and ip address. 
+Foreman needs SSH access to the machine running Jenkins. Foreman uses RSA certificates for authentication to Jenkins server, these have to be set up manually. You will need to know Jenkins server hostname and ip address.
+
 1) To resolve Jenkins server ip address, use dig:
 ```
 dig +short <jenkins_hostname>

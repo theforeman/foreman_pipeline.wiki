@@ -81,7 +81,11 @@ ssh-keygen -f ~/.ssh/<keyname> -t rsa -N '' -q
 ```
 cat ~/.ssh/<keyname>.pub | ssh root@<jenkins_hostname> "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
 ```
-5) prompt for root's password on Jenkins server will be displayed (root@jenkins.example.com's password:), enter a password.
+5) prompt for root's password on Jenkins server will be displayed:
+```
+root@jenkins.example.com's password:
+```
+enter a password.
 6) verify that certificate has been copied and authentication works:
 ```
 ssh -i ~/.ssh/<keyname> root@<jenkins_hostname>

@@ -86,6 +86,7 @@ cat ~/.ssh/<keyname>.pub | ssh root@<jenkins_hostname> "mkdir -p ~/.ssh && cat >
 root@jenkins.example.com's password:
 ```
 enter a password.
+
 6) verify that certificate has been copied and authentication works:
 ```
 ssh -i ~/.ssh/<keyname> root@<jenkins_hostname>

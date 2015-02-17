@@ -53,7 +53,10 @@ Go to main menu, **Integration > Tests**. Click on the Test name in the table.
 
 **Upload file content** - Allows uploading of test content from an existing file. Click on the 'Choose file' button, then on the 'Upload' button. Plus sign next to 'Content' shows the current content of the uploaded test. 
 
-NOTE: in progress
+**Specify build step** - Since test is an arbitrary file, it is necessary to instruct Jenkins what to do with it. Shell script can be started quite easily, we can use erb to fill in the filename for us:
+```
+sh ./<%= filename %>
+```
 
 ## Jenkins Instances
 Abstract representation of real Jenkins servers at our disposal.
@@ -91,7 +94,7 @@ enter a password.
 ```
 ssh -i ~/.ssh/<keyname> root@<jenkins_hostname>
 ```
-7) you should see something like this:
+you should see something like this:
 ```
 root@<jenkins_hostname>
 Last login: <date and time> from <somewhere>
@@ -100,7 +103,7 @@ Last login: <date and time> from <somewhere>
 Now you can create Jenkins instance.
 Go to main menu, **Integration > Jenkins Instances**. Click on the 'New Jenkins Instance' button on the right.
 
-Fill in all the required fields. Jenkins home folder defaults to /var/lib/jenkins for Red Hat family operating systems. For Certificate Path, add path where certificate generated in steps above is reachable (i.e. ~/.ssh/<keyname>)
+Fill in all the required fields. Jenkins home folder defaults to /var/lib/jenkins for Red Hat family operating systems. For Certificate Path, add path where certificate generated in steps above is reachable (i.e. ~/.ssh/<<keyname>>)
 
 WARNING: certificates are usually stored in ~/.ssh/ folder (as in steps above). Make sure user running Foreman has appropriate access rights to this folder. Jenkins Instance will not be created if certificates are not set up properly.  
 

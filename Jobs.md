@@ -1,5 +1,3 @@
-## Jobs
-
 ### Create a Job
 Go to main menu, **Integration > Jobs**. Click 'New Job' button on the right.
 ![](http://i.imgur.com/UswdJFj.png)

@@ -1,4 +1,3 @@
-## Jenkins Instances
 Abstract representation of real Jenkins servers at our disposal.
 
 ### Create Jenkins Instance

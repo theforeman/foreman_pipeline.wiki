@@ -42,6 +42,8 @@ Last login: <date and time> from <somewhere>
 Now you can create Jenkins instance.
 Go to main menu, **Integration > Jenkins Instances**. Click on the 'New Jenkins Instance' button on the right.
 
+[]!(http://i.imgur.com/UbWy52z.png)
+
 Fill in all the required fields. Jenkins home folder defaults to /var/lib/jenkins for Red Hat family operating systems. For Certificate Path, add path where certificate generated in steps above is reachable (i.e. ~/.ssh/<<keyname>>)
 
 WARNING: certificates are usually stored in ~/.ssh/ folder (as in steps above). Make sure user running Foreman has appropriate access rights to this folder. Jenkins Instance will not be created if certificates are not set up properly.  
@@ -50,4 +52,6 @@ WARNING: certificates are usually stored in ~/.ssh/ folder (as in steps above). 
 
 Got to main menu, **Integration > Jenkins Instances**. Click on the Jenkins Instance Name in the table.
 
-**Test Jenkins reachability** - Click on the 'Jenkins reachable?' button. If Jenkins can be reached, success message with Jenkins server version will be displayed.  
+**Test Jenkins reachability** - Click on the 'Jenkins reachable?' button. If Jenkins can be reached, success message with Jenkins server version will be displayed. 
+
+[]!(http://i.imgur.com/xydI8av.png)

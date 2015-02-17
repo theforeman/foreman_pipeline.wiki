@@ -12,3 +12,9 @@ Go to main menu, **Integration > Tests**. Click on the Test name in the table.
 ```
 sh ./<%= filename %>
 ```
+If you have a Ruby test file, you may need to write something like this to get it going:
+```
+#!/bin/bash -l
+rvm use 1.9.3@global
+ruby <%= filename %>
+```

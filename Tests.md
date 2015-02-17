@@ -1,5 +1,3 @@
-## Tests
-
 Tests represent test files that will be handed over to Jenkins for execution.
 
 ### Create Test

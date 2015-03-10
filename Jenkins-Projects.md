@@ -11,4 +11,5 @@ Select the desired Projects and click 'Add Projects' to add them. Continue searc
 Parametrized builds are supported. When displaying the table of Jenkins Projects assigned to the Job, click on the project name. List of parameters will be displayed if project has any. Default values may be changed. Next time when Job is run, Jenkins Projects will be built with new parameter values. Only String, Boolean and Text parameter types are supported at the present.
 
 ERB templating may be used to inject info from newly provisioned host to the parameters. There are currently 2 ruby hashes with the following structure available:
-<TODO: hash structure>  
+
+!!TODO: hash structure

@@ -19,10 +19,9 @@ Go to main menu, **Integration > Jobs**. Click on the Job name in the table.
 **Content View** - non-composite Content View containing Repositories with yum packages that will be installed on the host once provisioning finishes.
 ![](http://i.imgur.com/Zk8dLeg.png)
 
-**Jenkins Instance** - represents a Jenkins server that will carry out the build.
-![](http://i.imgur.com/lJmxUqY.png)
+**Jenkins Servers** - Jenkins Instances and Jenkins Users are configured here.
 
-**To Environment** - here is selected target Lifecycle Environment for the Job.
+**Environment** - here is selected target Lifecycle Environment for the Job.
 ![](http://i.imgur.com/cfAtGSj.png)
 
 **Jenkins Projects** - existing projects in Jenkins that are assigned to this job. All assigned projects are built when job runs.   

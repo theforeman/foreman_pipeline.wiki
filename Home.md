@@ -1,5 +1,6 @@
-Welcome to the abcde wiki!
+Welcome to the Foreman Pipeline wiki!
 
+This is the original outline of the project:
 * CI extension of existing Jenkins functionality with Dynflow:
   1. Dynflow checks Jenkins for pending tasks
   2. If pending tasks exist, let them finish

@@ -4,7 +4,7 @@
   + [Jenkins Instances][instances]
   + [Jenkins Users][users]
 
-[home]:https://github.com/xprazak2/abcde/wiki
-[jobs]:https://github.com/xprazak2/abcde/wiki/Jobs
-[instances]:https://github.com/xprazak2/abcde/wiki/Jenkins-Instances
-[users]:https://github.com/xprazak2/abcde/wiki/Jenkins-Users
+[home]:https://github.com/xprazak2/foreman-pipeline/wiki
+[jobs]:https://github.com/xprazak2/foreman-pipeline/wiki/Jobs
+[instances]:https://github.com/xprazak2/foreman-pipeline/wiki/Jenkins-Instances
+[users]:https://github.com/xprazak2/foreman-pipeline/wiki/Jenkins-Users

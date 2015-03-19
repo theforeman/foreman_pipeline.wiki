@@ -40,7 +40,7 @@ Last login: <date and time> from <somewhere>
 ```
 
 Now you can create Jenkins instance.
-Go to main menu, **Integration > Jenkins Instances**. Click on the 'New Jenkins Instance' button on the right.
+Go to main menu, **Pipeline > Jenkins Instances**. Click on the 'New Jenkins Instance' button on the right.
 
 ![](http://i.imgur.com/UbWy52z.png)
 
@@ -50,7 +50,7 @@ WARNING: certificates are usually stored in ~/.ssh/ folder (as in steps above). 
 
 ### Configure Jenkins Instance
 
-Got to main menu, **Integration > Jenkins Instances**. Click on the Jenkins Instance Name in the table.
+Got to main menu, **Pipeline > Jenkins Instances**. Click on the Jenkins Instance Name in the table.
 
 **Test Jenkins reachability** - Click on the 'Jenkins reachable?' button. If Jenkins can be reached, success message with Jenkins server version will be displayed. 
 

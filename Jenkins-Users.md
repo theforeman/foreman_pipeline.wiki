@@ -1,7 +1,7 @@
 Jenkins Users are necessary for authorization to the Jenkins CI server.
 
 ### Create Jenkins User
-1) Go to main menu, **Integration > Jobs**. 
+1) Go to main menu, **Pipeline > Jobs**. 
 
 2) Click on the 'Jenkins Server' tab.
 

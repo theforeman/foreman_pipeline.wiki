@@ -1,10 +1,10 @@
 ### Create a Job
-Go to main menu, **Integration > Jobs**. Click 'New Job' button on the right.
+Go to main menu, **Pipeline > Jobs**. Click 'New Job' button on the right.
 ![](http://i.imgur.com/UswdJFj.png)
 Fill in the form and submit. 
 
 ### Configure a Job
-Go to main menu, **Integration > Jobs**. Click on the Job name in the table.
+Go to main menu, **Pipeline > Jobs**. Click on the Job name in the table.
 ![](http://i.imgur.com/UnML3V1.png)
 
 **Details** - Show Job overview. Left column shows Job name and how the Job is triggered. Job can be triggered manually, on successfull Repository sync and/or Content View promotion. Job requires Hostgroup, Compute Resource, Content View, Jenkins Instance and Lifecycle Environmnet to run.

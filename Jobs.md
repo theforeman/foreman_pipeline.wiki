@@ -31,7 +31,7 @@ After that, proceed with Environment selection.
 Only Environments in selected paths will be displayed and may be assigned. 
 ![](http://i.imgur.com/F1M05qD.png)
 
-**Jenkins Projects** - existing projects in Jenkins that are assigned to this job. All assigned projects are built when job runs.   
+**Jenkins Projects** - existing projects in Jenkins that are assigned to this job. All assigned projects are built when job runs. Projects are described in detail [here](https:///github.com/xprazak2/foreman-pipeline/wiki/Jenkins-Projects)
 
 ### Run a Job
 

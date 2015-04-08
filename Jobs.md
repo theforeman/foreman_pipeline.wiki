@@ -19,7 +19,7 @@ Go to main menu, **Pipeline > Jobs**. Click on the Job name in the table.
 **Content View** - non-composite Content View containing Repositories with yum packages that will be installed on the host once provisioning finishes.
 ![](http://i.imgur.com/Zk8dLeg.png)
 
-**Jenkins Servers** - Jenkins Instances are configured here. Choose the desired Jenkins Instance from the list and click 'Set Jenkins Instance'.
+**Jenkins Instances** - Jenkins Instances are configured here. Choose the desired Jenkins Instance from the list and click 'Set Jenkins Instance'.
 
 
 **Environment** - Lifecycle environment Paths and target Lifecycle Environment for the Job are selected here.

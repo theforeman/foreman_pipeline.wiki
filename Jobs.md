@@ -31,7 +31,7 @@ After that, proceed with Environment selection.
 Only Environments in selected paths will be displayed and may be assigned. 
 ![](http://i.imgur.com/F1M05qD.png)
 
-**Jenkins Projects** - existing projects in Jenkins that are assigned to this job. All assigned projects are built when job runs. Projects are described in detail [here](https:///github.com/xprazak2/foreman-pipeline/wiki/Jenkins-Projects)
+**Jenkins Projects** - existing projects in Jenkins that are assigned to this job. All assigned projects are built when job runs. Projects are described in detail [here](https:///github.com/xprazak2/foreman-pipeline/wiki/Jenkins-Projects).
 
 ### Run a Job
 
@@ -42,3 +42,7 @@ There are 3 possible ways to run a Job.
 1.  Job is triggered manually.
 
 These options are set when job is created and may be changed in Job's details tab.
+
+### Promote a Content view
+
+When Job finishes and all Jenkins projects assigned to him are built with success on Jenkins server, Content View assigned to the Job may be promoted to the next Environment. You can turn this feature on/off in the Job's details tab (CV promotions? option).

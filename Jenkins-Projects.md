@@ -16,4 +16,4 @@ Parametrized builds are supported. When displaying the table of Jenkins Projects
 ![](http://i.imgur.com/ufUG6kz.png)
 ERB templating may be used to inject info from newly provisioned host to the parameters. There are currently 2 ruby hashes with the following structure available:
 
-!!TODO: hash structure
+![](http://i.imgur.com/SvthdTs.png)

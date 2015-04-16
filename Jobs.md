@@ -45,4 +45,4 @@ These options are set when job is created and may be changed in Job's details ta
 
 ### Promote a Content view
 
-When Job finishes and all Jenkins projects assigned to him are built with success on Jenkins server, Content View assigned to the Job may be promoted to the next Environment. You can turn this feature on/off in the Job's details tab (CV promotions? option).
+When Job finishes and all Jenkins projects assigned to him are built with success on Jenkins server, Content View assigned to the Job may be promoted to the next Environment. Whether or not the Content View gets promoted depends on the number of 'To Environments' the Job is configured with. For more details on Environments, see xxx. 

@@ -44,7 +44,7 @@ Go to main menu, **Pipeline > Jenkins Instances**. Click on the 'New Jenkins Ins
 
 ![](http://i.imgur.com/UbWy52z.png)
 
-Fill in all the required fields. Jenkins home folder defaults to /var/lib/jenkins for Red Hat family operating systems. For Certificate Path, add path where certificate generated in steps above is reachable (i.e. ~/.ssh/<<keyname>>)
+Fill in all the required fields. Jenkins home folder defaults to /var/lib/jenkins for Red Hat family operating systems. For Certificate Path, add path where certificate generated in steps above is reachable (i.e. ~/.ssh/\<keyname\>)
 
 WARNING: certificates are usually stored in ~/.ssh/ folder (as in steps above). Make sure user running Foreman has appropriate access rights to this folder. Jenkins Instance will not be created if certificates are not set up properly.  
 

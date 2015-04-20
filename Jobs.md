@@ -7,8 +7,8 @@ Fill in the form and submit.
 Go to main menu, **Pipeline > Jobs**. Click on the Job name in the table.
 ![](http://i.imgur.com/9rHCsgs.png)
 
-**Details** - Show Job overview. Left column shows Job name and how the Job is triggered. Job can be triggered manually, on successfull Repository sync and/or Content View promotion. Job requires Hostgroup, Compute Resource, Content View, Jenkins Instance and Lifecycle Environmnet to run.
-![](http://i.imgur.com/5yKfL6y.png)
+**Details** - Shows Job overview. Left column shows Job name and how the Job is triggered. Job can be triggered manually, on successful Repository sync and/or Content View promotion. Job requires Hostgroup, Compute Resource, Content View, Jenkins Instance, Jenkins User and Lifecycle Environment to run.
+![](http://i.imgur.com/lnq2wlj.png)
 
 **Hostgroup** - Specifies the parameters of the host that will be provisioned. All Hostgroup properties, that can be set, should be properly configured (except for Lifecycle Environment). Smart Proxy should contain DHCP feature. Operating systems used during development were Fedora 19 with PXE boot and Katello Kickstart default,  CentOS 6 with PXE boot and Katello Kickstart for RHEL - you may need to modify templates and enable repos containing puppet, subscription-manager and katello-agent for CentOS. New foreman_pipeline_jenkins_pubkey snippet is available in provisioning templates, you **have to modify** your provisioning template **manually** and make it use this snippet. For detail on hostgroups and provisioning see [Foreman doc](http://theforeman.org/manuals/1.6/index.html#1.Foreman1.6Manual).
 ![](http://i.imgur.com/p2ow49P.png)

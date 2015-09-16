@@ -41,6 +41,8 @@ There are 3 possible ways to run a Job.
 
 These options are set when job is created and may be changed in Job's details tab.
 
+Because jobs can start automatically, it is presumed they run mostly without user supervision. Even when a job is triggered manually, there is only a notification message providing information whether job started successfully or not. If you want to see what is going on with your job, go to **Monitor > Tasks**. Tasks page provide users with overview about running and executed tasks and points you to the source of the problem if something went wrong.
+
 ### Promote a Content view
 
 When Job finishes and all Jenkins projects assigned to him are built with success on Jenkins server, Content View assigned to the Job may be promoted to the next Environment. Whether or not the Content View gets promoted depends on the number of 'To Environments' the Job is configured with.

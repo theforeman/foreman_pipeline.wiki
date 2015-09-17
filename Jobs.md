@@ -10,13 +10,13 @@ Go to main menu, **Pipeline > Jobs**. Click on the Job name in the table.
 **Details** - Shows Job overview. Left column shows Job name and how the Job is triggered. Job can be triggered manually, on successful Repository sync and/or Content View promotion. Job requires Hostgroup, Compute Resource, Content View, Jenkins Instance, Jenkins User and Lifecycle Environment to run.
 ![](http://i.imgur.com/lnq2wlj.png)
 
-**Hostgroup** - Specifies the parameters of the host that will be provisioned. All Hostgroup properties, that can be set, should be properly configured (except for Lifecycle Environment). Smart Proxy should contain DHCP feature. Operating systems used during development were Fedora 19 with PXE boot and Katello Kickstart default,  CentOS 6 with PXE boot and Katello Kickstart for RHEL - you may need to modify templates and enable repos containing puppet, subscription-manager and katello-agent for CentOS. New foreman_pipeline_jenkins_pubkey snippet is available in provisioning templates, you **have to modify** your provisioning template **manually** and make it use this snippet. For detail on hostgroups and provisioning see [Foreman doc](http://theforeman.org/manuals/1.6/index.html#1.Foreman1.6Manual).
+**Hostgroup** - Specifies the parameters of the host that will be provisioned. A hostgroup should have Puppet Master and Puppet CA configured. Operating systems used during development were Fedora 19 and CentOS 6 (any Foreman supported OS should be fine, but only these two were tested so far), both with with Kickstart Default PXELinux and Katello Kickstart default - you may need to modify templates and enable repos containing puppet, subscription-manager and katello-agent for CentOS. Make sure your hostgroup configures Puppet for its hosts, newly created host must send Puppet report to Foreman after its creation, which is signal for Foreman to continue with the workflow. New foreman_pipeline_jenkins_pubkey snippet is available in provisioning templates, you **have to modify** your provisioning template **manually** and make it use this snippet. For detail on hostgroups and provisioning see [Foreman doc](http://www.theforeman.org/manuals/1.9/index.html#4.4Provisioning).
 ![](http://i.imgur.com/p2ow49P.png)
 
 **Compute Resource** - Compute Resource that will be used by Foreman for provisioning. Only those within configured Compute Profile for selected Hostgroup are displayed in 'Resources' tab. If Job has no Hostgroup set, no Compute resources will show in their tab. When Hostgroup is changed, Compute Resource for the Job is removed and must be set again.
 ![](http://i.imgur.com/o2beXzK.png)
 
-**Content View** - non-composite Content View containing Repositories with yum packages that will be installed on the host once provisioning finishes.
+**Content View** - non-composite Content View containing Repositories with yum packages that should be installed on the host once provisioning finishes.
 ![](http://i.imgur.com/Z1OWszs.png)
 
 **Jenkins Instances** - Jenkins Instances are configured here. Choose the desired Jenkins Instance from the list and click 'Set Jenkins Instance'.
@@ -26,7 +26,7 @@ Go to main menu, **Pipeline > Jobs**. Click on the Job name in the table.
 
 ![](http://i.imgur.com/mmEKW6w.png)
 
-Click 'To environments' button to proceed to 'To environments' selection. Only a successors of an environment which is already set for the Job are admissible as 'To environments'. If no 'To environments are selected, Job will not be promoted to the next environment after it has successfully finished.
+Click 'To environments' button to proceed to 'To environments' selection. Only a successors of an environment which is already set for the Job are admissible as 'To environments'. If no 'To environments' are selected, Job will not be promoted to the next environment after it has successfully finished.
 ![](http://i.imgur.com/kGp8M2S.png)
 
 **Jenkins Projects** - existing projects in Jenkins that are assigned to this job. All assigned projects are built when job runs. Projects are described in detail [here](https:///github.com/xprazak2/foreman-pipeline/wiki/Jenkins-Projects).
